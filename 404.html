@@ -4,67 +4,94 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#FFF6EA">
-    <title>Page not found — Little Lost Things Bureau</title>
+    <title>Parcel for your missing page - Little Lost Things Bureau</title>
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23E5484D' d='M16 2C12 8 5 15 5 21a11 11 0 0 0 22 0C27 15 20 8 16 2z'/%3E%3C/svg%3E">
     <link rel="stylesheet" href="/style.css">
     <script src="/script.js" defer></script>
   </head>
   <body>
-    <header class="bureau-bar">LITTLE LOST THINGS BUREAU <span aria-hidden="true">·</span> OPEN TODAY</header>
+    <header class="bureau-bar">
+      <span class="bureau-name">LITTLE LOST THINGS BUREAU</span>
+      <span class="open-sign">OPEN</span>
+      <a class="header-home" href="/">Home</a>
+    </header>
 
     <main class="bureau">
       <section class="intro-section" aria-labelledby="page-title">
-        <p class="eyebrow">A NOTE FROM THE FRONT DESK</p>
         <h1 id="page-title">Oh! We've lost something.</h1>
         <p class="intro">The page you wanted isn't here (error 404). It got mixed up in the post and ended up with us.</p>
       </section>
 
-      <section class="escape" aria-label="Find your way home">
-        <p>Every lost page deserves a way home.</p>
-        <a class="button button-primary return-button" href="/">Return to the Bureau</a>
-        <a class="back-link" id="back-link" href="/">Go back</a>
-      </section>
-
       <section class="parcel-section" aria-label="A parcel has arrived">
-        <div class="parcel-scene" id="parcel-scene">
-          <div class="pip-wrap" id="pip-wrap">
-            <svg class="pip-art" viewBox="0 0 150 150" role="img" aria-label="Pip the little red droplet">
-              <path class="pip-arm" d="M31 91c-12 0-17 8-15 17 2 7 9 8 15 3M119 91c12 0 17 8 15 17-2 7-9 8-15 3" fill="none" stroke="#E5484D" stroke-width="9" stroke-linecap="round"/>
-              <path d="M75 10C62 30 35 58 35 88a40 40 0 0 0 80 0C115 58 88 30 75 10z" fill="#E5484D" stroke="#6B1D2E" stroke-width="2"/>
-              <ellipse cx="59" cy="94" rx="8" ry="5" fill="#F7C6C7"/>
-              <ellipse cx="91" cy="94" rx="8" ry="5" fill="#F7C6C7"/>
-              <g class="pip-face-worried">
-                <ellipse cx="62" cy="75" rx="5" ry="7" fill="#FFF6EA"/>
-                <ellipse cx="88" cy="75" rx="5" ry="7" fill="#FFF6EA"/>
-                <circle cx="63" cy="77" r="2.4" fill="#6B1D2E"/>
-                <circle cx="89" cy="77" r="2.4" fill="#6B1D2E"/>
-                <path d="M69 88q6-7 12 0" fill="none" stroke="#6B1D2E" stroke-width="2.5" stroke-linecap="round"/>
-              </g>
-              <g class="pip-face-happy">
-                <path d="M56 77q6 8 12 0M82 77q6 8 12 0" fill="none" stroke="#6B1D2E" stroke-width="2.5" stroke-linecap="round"/>
-                <path d="M67 83q8 11 16 0" fill="#FFF6EA" stroke="#6B1D2E" stroke-width="2"/>
-              </g>
-            </svg>
-            <div aria-live="polite" aria-atomic="true">
-              <div class="pip-speech" id="pip-speech" hidden>Psst... try visiting /pip</div>
+        <div class="parcel-counter">
+          <div class="parcel-scene" id="parcel-scene">
+            <div class="pip-wrap" id="pip-wrap">
+              <svg class="pip-art" viewBox="0 0 180 200" role="img" aria-label="Pip, a chunky red droplet with a curl, rosy cheeks, and tiny feet">
+                <path class="pip-arm" d="M48 132c-17-2-23 9-17 18 5 7 12 5 20 0m78-18c17-2 23 9 17 18-5 7-12 5-20 0" fill="none" stroke="#6B1D2E" stroke-width="10" stroke-linecap="round"/>
+                <path class="pip-arm" d="M48 132c-17-2-23 9-17 18 5 7 12 5 20 0m78-18c17-2 23 9 17 18-5 7-12 5-20 0" fill="none" stroke="#E5484D" stroke-width="7" stroke-linecap="round"/>
+                <ellipse cx="65" cy="183" rx="13" ry="6" fill="#6B1D2E"/>
+                <ellipse cx="115" cy="183" rx="13" ry="6" fill="#6B1D2E"/>
+                <path d="M91 31c-8-12-3-24 7-25 8-1 12 7 8 14 11-2 18 7 13 16-4 7-14 8-23 4" fill="#E5484D" stroke="#6B1D2E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                <path class="pip-body" d="M93 29C66 37 31 68 28 111c-3 42 23 67 62 67s65-25 62-67c-3-43-37-74-59-82z" fill="#E5484D" stroke="#6B1D2E" stroke-width="3"/>
+                <path d="M51 78c8-22 24-35 40-40-7 14-7 23-5 34-11 0-23 3-35 6z" fill="#FFF6EA" opacity=".42"/>
+                <ellipse cx="56" cy="132" rx="11" ry="7" fill="#F7C6C7"/>
+                <ellipse cx="124" cy="132" rx="11" ry="7" fill="#F7C6C7"/>
+                <g class="pip-face-worried">
+                  <path d="M51 91l17 6m44-6-17 6" fill="none" stroke="#6B1D2E" stroke-width="4" stroke-linecap="round"/>
+                  <ellipse cx="64" cy="107" rx="7" ry="9" fill="#FFF6EA"/>
+                  <ellipse cx="116" cy="107" rx="7" ry="9" fill="#FFF6EA"/>
+                  <circle cx="66" cy="109" r="3.5" fill="#6B1D2E"/>
+                  <circle cx="114" cy="109" r="3.5" fill="#6B1D2E"/>
+                  <path d="M83 127q7-8 14 0" fill="none" stroke="#6B1D2E" stroke-width="3" stroke-linecap="round"/>
+                </g>
+                <g class="pip-face-happy">
+                  <path d="M54 106q10 10 20 0m32 0q10 10 20 0" fill="none" stroke="#6B1D2E" stroke-width="4" stroke-linecap="round"/>
+                  <path d="M79 119q12 18 24 0" fill="#FFF6EA" stroke="#6B1D2E" stroke-width="3" stroke-linejoin="round"/>
+                </g>
+                <g class="pip-face-giggle">
+                  <path d="M53 106q10 10 20 0m34 0q10 10 20 0" fill="none" stroke="#6B1D2E" stroke-width="4" stroke-linecap="round"/>
+                  <ellipse cx="91" cy="126" rx="12" ry="14" fill="#FFF6EA" stroke="#6B1D2E" stroke-width="3"/>
+                  <path d="M83 132q8 7 16 0" fill="none" stroke="#E5484D" stroke-width="3" stroke-linecap="round"/>
+                </g>
+              </svg>
+              <div aria-live="polite" aria-atomic="true">
+                <div class="pip-speech" id="pip-speech" hidden>Psst... try visiting /pip</div>
+              </div>
+              <button class="pip-belly" id="pip-belly" type="button" aria-label="Ask Pip for a secret" hidden></button>
             </div>
-            <button class="pip-belly" id="pip-belly" type="button" aria-label="Ask Pip for a secret" hidden></button>
-          </div>
 
-          <div class="parcel">
-            <div class="parcel-lid" aria-hidden="true"></div>
-            <div class="parcel-body" aria-hidden="true">
-              <span class="parcel-tape"></span>
-            </div>
-            <div class="tag-string" aria-hidden="true"></div>
-            <div class="lost-tag">
-              <p class="tag-title">LOST PROPERTY TAG</p>
-              <p class="tag-number">No. 00404</p>
-              <p class="tag-line"><strong>LAST SEEN AT:</strong> <span id="requested-path">your missing page</span></p>
-              <p class="tag-line"><strong>STATUS:</strong> Not found in our records.</p>
-              <div class="found-stamp" id="found-stamp" hidden>
-                <span>FOUND!</span>
-                <time id="found-date"></time>
+            <div class="parcel">
+              <div class="parcel-body" aria-hidden="true">
+                <span class="parcel-mouth"></span>
+                <span class="parcel-tape"></span>
+                <span class="parcel-fold"></span>
+              </div>
+              <div class="parcel-lid" aria-hidden="true">
+                <span class="parcel-flap flap-back"></span>
+                <span class="parcel-flap flap-left"></span>
+                <span class="parcel-flap flap-right"></span>
+                <span class="parcel-flap flap-front"></span>
+              </div>
+              <span class="tag-string" aria-hidden="true"></span>
+              <svg class="twine-bow" viewBox="0 0 86 48" aria-hidden="true">
+                <path d="M43 24C31 4 13 5 11 17c-2 10 12 15 32 7-9 20-2 28 7 18 7-8 2-17-7-18 21 8 35 3 32-7-3-12-21-11-32 7z" fill="#E0B989" stroke="#6B1D2E" stroke-width="2.5" stroke-linejoin="round"/>
+                <circle cx="43" cy="24" r="5" fill="#C89B6D" stroke="#6B1D2E" stroke-width="2"/>
+              </svg>
+              <div class="fragile-sticker"><span id="sticker-text">FRAGILE - LITTLE PAGE</span></div>
+              <div class="postmark" aria-hidden="true">
+                <span>POSTED</span>
+                <time id="postmark-date"></time>
+              </div>
+              <div class="lost-tag">
+                <span class="tag-hole" aria-hidden="true"></span>
+                <p class="tag-title">LOST PROPERTY TAG</p>
+                <p class="tag-number">No. 00404</p>
+                <p class="tag-line"><strong>LAST SEEN AT:</strong><span class="tag-path" id="requested-path">your missing page</span></p>
+                <p class="tag-line tag-status"><strong>STATUS:</strong> Not found in our records.</p>
+                <div class="found-stamp" id="found-stamp" hidden>
+                  <span>FOUND!</span>
+                  <time id="found-date"></time>
+                </div>
               </div>
             </div>
           </div>
@@ -74,8 +101,15 @@
         <div aria-live="polite" aria-atomic="true">
           <div class="revealed-note" id="revealed-note" hidden>
             <p>Hello! I'm Pip. I was supposed to be a page called <span id="note-path">your missing page</span>, but the address got smudged. I'm sorry you came all this way. Please take me home?</p>
+            <p class="missing-story" id="missing-story"></p>
           </div>
         </div>
+      </section>
+
+      <section class="escape" aria-label="Find your way home">
+        <p>Every lost page deserves a way home.</p>
+        <a class="button button-primary return-button" href="/">Return to the Bureau</a>
+        <a class="back-link" id="back-link" href="/">Go back</a>
       </section>
 
       <section class="home-hint" id="home-hint" hidden>
@@ -83,8 +117,17 @@
       </section>
 
       <section class="stamp-book" aria-labelledby="stamp-book-title">
-        <h2 id="stamp-book-title">Pip's stamp book</h2>
-        <p class="found-count">Lost things you've found: <strong id="found-count">0</strong></p>
+        <div class="stamp-book-heading">
+          <h2 id="stamp-book-title">Pip's stamp book</h2>
+          <div class="achievement-stamp" id="chief-finder" role="status" aria-label="Achievement unlocked: Chief Finder" hidden>
+            <span>CHIEF FINDER</span>
+            <small>3+ FOUND</small>
+          </div>
+        </div>
+        <p class="found-count">
+          <span id="stamp-book-empty">Your stamp book is empty. Lost things are out there.</span>
+          <span id="stamp-book-filled" hidden>Lost things you've found: <strong id="found-count">0</strong></span>
+        </p>
         <ol class="stamp-list" id="stamp-list" aria-label="Found missing paths"></ol>
       </section>
     </main>

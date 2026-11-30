@@ -4,6 +4,8 @@
 
 Every missing web page is delivered to a tiny Lost & Found Bureau. A parcel addressed to the visitor's missing URL has arrived. Inside is Pip, a little lost red droplet mascot.
 
+When a parcel is inspected, Pip shares a path-specific explanation and adds a postage stamp to the visitor's scrapbook. Finding three unique paths earns the CHIEF FINDER achievement.
+
 ## Live site
 
 Live URL: `[add deployed URL here]`
@@ -41,4 +43,6 @@ The pages use semantic landmarks, a single main heading per page, visible keyboa
 
 ## Credits
 
-No third-party code is used. All art is hand-written SVG/CSS. AI-tool disclosure: `[add disclosure here]`. The mascot idea was inspired by the team's earlier project RaktCo; no code, art, or data from that project was reused.
+No third-party code, fonts, images or audio. All art is hand-written inline SVG and CSS, created during the sprint.
+
+AI tools used: Claude (concept, prompts, code review), ChatGPT (concept suggestions), GitHub Copilot / Cline with Gemini / Antigravity (code generation and testing). 
