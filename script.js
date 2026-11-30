@@ -23,6 +23,18 @@ const stickerOptions = [
   "OPEN GENTLY"
 ];
 const stampColors = ["#f1c5bd", "#d4e5d0", "#d9d3ef", "#f4dda9", "#bcdce1", "#e8c9da", "#c7dfd5", "#efc9a8"];
+const parcelPaths = [
+  "/lost/umbrella",
+  "/misplaced/sock",
+  "/where/did/the/key/go",
+  "/tea-time-page",
+  "/follow/the/butterfly",
+  "/nothing/to/see/here",
+  "/page/on/holiday",
+  "/a/very/lost/page",
+  "/oops/wrong/turn",
+  "/snack/break"
+];
 const formattedToday = new Intl.DateTimeFormat(undefined, {
   month: "short",
   day: "numeric",
@@ -52,16 +64,6 @@ document.getElementById("sticker-text").textContent = stickerOptions[pathnameHas
 const homeHint = document.getElementById("home-hint");
 if (/(^|[\/._-])(home|index|main|start)(?=$|[\/._-])/i.test(window.location.pathname)) {
   homeHint.hidden = false;
-}
-
-const backLink = document.getElementById("back-link");
-if (window.history.length <= 1) {
-  backLink.hidden = true;
-} else {
-  backLink.addEventListener("click", (event) => {
-    event.preventDefault();
-    window.history.back();
-  });
 }
 
 function getFoundPaths() {
@@ -173,6 +175,13 @@ const belly = document.getElementById("pip-belly");
 const speech = document.getElementById("pip-speech");
 
 inspectButton.addEventListener("click", () => {
+  if (scene.classList.contains("is-open")) {
+    const nextPaths = parcelPaths.filter((path) => path !== window.location.pathname);
+    const nextPath = nextPaths[Math.floor(Math.random() * nextPaths.length)];
+    window.location.assign(nextPath);
+    return;
+  }
+
   if (motionPreference.matches) {
     document.documentElement.classList.add("reduce-motion");
   }
@@ -183,7 +192,7 @@ inspectButton.addEventListener("click", () => {
   belly.hidden = false;
   date.textContent = formattedToday;
   renderStampBook(recordFoundPath(requestedPath));
-  inspectButton.textContent = "Parcel inspected";
+  inspectButton.textContent = "Send me another parcel";
 });
 
 belly.addEventListener("click", () => {
