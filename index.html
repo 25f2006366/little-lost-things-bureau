@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#FFF6EA">
     <title>Little Lost Things Bureau</title>
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23E5484D' d='M16 2C12 8 5 15 5 21a11 11 0 0 0 22 0C27 15 20 8 16 2z'/%3E%3C/svg%3E">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23E5484D' d='M16 2C12 8 5 15 5 21a11 11 0 0 0 22 0C27 15 20 8 16 2z'/%3E%3Ccircle cx='12' cy='18' r='2.5' fill='%23FFF6EA'/%3E%3Ccircle cx='20' cy='18' r='2.5' fill='%23FFF6EA'/%3E%3Ccircle cx='12.5' cy='18.5' r='1' fill='%236B1D2E'/%3E%3Ccircle cx='20.5' cy='18.5' r='1' fill='%236B1D2E'/%3E%3Ccircle cx='9.5' cy='23' r='2' fill='%23F7C6C7'/%3E%3Ccircle cx='22.5' cy='23' r='2' fill='%23F7C6C7'/%3E%3C/svg%3E">
     <link rel="stylesheet" href="/style.css">
   </head>
   <body>
@@ -19,16 +19,93 @@
       <h1>Welcome to the Little Lost Things Bureau</h1>
       <p class="intro">We look after little things that have lost their way. There’s always room for one more.</p>
       <a class="button button-primary" href="/lost-and-found/shelf">Visit the lost property shelf</a>
-      <div class="lobby-art" aria-hidden="true">
-        <svg viewBox="0 0 280 150" role="img">
-          <path d="M37 118h206V46H37z" fill="#C89B6D"/>
-          <path d="M37 46l103-30 103 30-103 29z" fill="#E0B989"/>
-          <path d="M140 75v43" fill="none" stroke="#6B1D2E" stroke-width="3" stroke-dasharray="4 5"/>
-          <path d="M120 59c3-14 16-23 27-16 13 9 2 28-11 38-10-6-20-12-16-22z" fill="#E5484D"/>
-          <circle cx="133" cy="52" r="2.5" fill="#FFF6EA"/>
-          <circle cx="141" cy="53" r="2.5" fill="#FFF6EA"/>
+      <figure class="lobby-storefront" aria-hidden="true">
+        <svg viewBox="0 0 480 340" aria-hidden="true" focusable="false">
+          <defs>
+            <linearGradient id="shop-counter" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#E0B989"/>
+              <stop offset="1" stop-color="#C89B6D"/>
+            </linearGradient>
+            <linearGradient id="shop-glass" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#FFF6EA"/>
+              <stop offset="1" stop-color="#F7C6C7" stop-opacity=".45"/>
+            </linearGradient>
+            <filter id="shop-drop-shadow" x="-.1" y="-.1" width="1.2" height="1.3">
+              <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#4B1825" flood-opacity=".16"/>
+            </filter>
+          </defs>
+
+          <ellipse cx="240" cy="318" rx="194" ry="12" fill="#6B1D2E" opacity=".12"/>
+
+          <g filter="url(#shop-drop-shadow)">
+            <rect x="42" y="110" width="396" height="190" rx="13" fill="#E9CBA8" stroke="#6B1D2E" stroke-width="4"/>
+            <rect x="118" y="25" width="244" height="42" rx="11" fill="#FFF6EA" stroke="#6B1D2E" stroke-width="3"/>
+            <path d="M133 38h15M332 38h15" stroke="#E5484D" stroke-width="3" stroke-linecap="round"/>
+            <text x="240" y="52" fill="#6B1D2E" font-family="Georgia,serif" font-size="13" font-weight="700" letter-spacing="1.1" text-anchor="middle">LITTLE LOST THINGS</text>
+
+            <rect x="48" y="72" width="384" height="55" fill="#6B1D2E"/>
+            <rect x="48" y="72" width="48" height="55" fill="#F7C6C7"/>
+            <rect x="144" y="72" width="48" height="55" fill="#FFF6EA"/>
+            <rect x="240" y="72" width="48" height="55" fill="#E5484D"/>
+            <rect x="336" y="72" width="48" height="55" fill="#F7C6C7"/>
+            <path d="M48 72H432V124" fill="none" stroke="#6B1D2E" stroke-width="4"/>
+            <path d="M48 124c0 13 10 21 24 21s24-8 24-21z" fill="#F7C6C7" stroke="#6B1D2E" stroke-width="3"/>
+            <path d="M96 124c0 13 10 21 24 21s24-8 24-21z" fill="#6B1D2E" stroke="#6B1D2E" stroke-width="3"/>
+            <path d="M144 124c0 13 10 21 24 21s24-8 24-21z" fill="#FFF6EA" stroke="#6B1D2E" stroke-width="3"/>
+            <path d="M192 124c0 13 10 21 24 21s24-8 24-21z" fill="#6B1D2E" stroke="#6B1D2E" stroke-width="3"/>
+            <path d="M240 124c0 13 10 21 24 21s24-8 24-21z" fill="#E5484D" stroke="#6B1D2E" stroke-width="3"/>
+            <path d="M288 124c0 13 10 21 24 21s24-8 24-21z" fill="#6B1D2E" stroke="#6B1D2E" stroke-width="3"/>
+            <path d="M336 124c0 13 10 21 24 21s24-8 24-21z" fill="#F7C6C7" stroke="#6B1D2E" stroke-width="3"/>
+            <path d="M384 124c0 13 10 21 24 21s24-8 24-21z" fill="#6B1D2E" stroke="#6B1D2E" stroke-width="3"/>
+
+            <path d="M392 143v13" stroke="#6B1D2E" stroke-width="3" stroke-linecap="round"/>
+            <rect x="366" y="155" width="54" height="38" rx="5" fill="#F7C6C7" stroke="#6B1D2E" stroke-width="3"/>
+            <text x="393" y="180" fill="#6B1D2E" font-family="ui-rounded, sans-serif" font-size="12" font-weight="900" letter-spacing="1.4" text-anchor="middle">OPEN</text>
+
+            <rect x="66" y="147" width="288" height="122" rx="8" fill="#FFF6EA" stroke="#6B1D2E" stroke-width="5"/>
+            <rect x="76" y="157" width="268" height="102" rx="3" fill="url(#shop-glass)" stroke="#C89B6D" stroke-width="2"/>
+            <path d="M84 160h72l-49 90H84z" fill="#FFF" opacity=".28"/>
+
+            <path d="M85 207h250l8 7H78z" fill="#C89B6D" stroke="#6B1D2E" stroke-width="2"/>
+            <path d="M85 253h250l8 7H78z" fill="#C89B6D" stroke="#6B1D2E" stroke-width="2"/>
+
+            <path d="M96 183c3-16 13-25 24-25s21 9 24 25c-8-6-15-6-24 0-9-6-16-6-24 0z" fill="#E5484D" stroke="#6B1D2E" stroke-width="2.5" stroke-linejoin="round"/>
+            <path d="M120 160v34c0 9-5 14-12 12" fill="none" stroke="#6B1D2E" stroke-width="3" stroke-linecap="round"/>
+            <path d="M170 160h20v21c0 8 4 11 11 14l7 3c6 3 4 11-3 12h-28c-8 0-13-5-13-12v-8c8 0 13-5 13-12v-18z" fill="#F7C6C7" stroke="#6B1D2E" stroke-width="2.5" stroke-linejoin="round"/>
+            <path d="M170 160h20v8h-20z" fill="#E5484D" stroke="#6B1D2E" stroke-width="2"/>
+            <path d="M170 164h20" stroke="#FFF6EA" stroke-width="2"/>
+            <path d="M165 190c5 1 9 0 12-3v10l-11 2c-2-2-2-6-1-9z" fill="#E5484D" opacity=".72"/>
+            <circle cx="247" cy="176" r="8" fill="none" stroke="#6B1D2E" stroke-width="4"/>
+            <path d="M254 176h25v6h-7v7h-6v-7h-7v7h-6" fill="none" stroke="#C89B6D" stroke-width="5" stroke-linecap="square" stroke-linejoin="round"/>
+            <path d="M254 176h25v6h-7v7h-6v-7h-7v7h-6" fill="none" stroke="#6B1D2E" stroke-width="2.5" stroke-linecap="square" stroke-linejoin="round"/>
+
+            <path d="M141 221h20l9 9v20h-29z" fill="#FFF6EA" stroke="#6B1D2E" stroke-width="2.5" stroke-linejoin="round"/>
+            <path d="M161 221v10h9M147 237h16m-16 5h13" fill="none" stroke="#E5484D" stroke-width="2" stroke-linecap="round"/>
+            <path d="M246 230h31v17h-31z" fill="#FFF6EA" stroke="#6B1D2E" stroke-width="2.5"/>
+            <path d="M277 234c12-3 12 12 0 10" fill="none" stroke="#6B1D2E" stroke-width="3"/>
+            <path d="M250 228c2-7 14-7 16 0" fill="none" stroke="#E5484D" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M243 249h38" stroke="#C89B6D" stroke-width="3" stroke-linecap="round"/>
+
+            <text x="291" y="202" fill="#6B1D2E" font-family="ui-monospace,monospace" font-size="6" font-weight="700" letter-spacing=".4">SHELF A</text>
+            <text x="86" y="250" fill="#6B1D2E" font-family="ui-monospace,monospace" font-size="6" font-weight="700" letter-spacing=".4">SHELF B</text>
+
+            <rect x="58" y="266" width="304" height="10" rx="3" fill="#E0B989" stroke="#6B1D2E" stroke-width="2"/>
+
+            <path d="M25 285q0-12 13-12h404q13 0 13 12v28H25z" fill="url(#shop-counter)" stroke="#6B1D2E" stroke-width="4"/>
+            <path d="M30 282h420" stroke="#FFF6EA" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+            <ellipse cx="240" cy="284" rx="20" ry="5" fill="#6B1D2E" opacity=".25"/>
+            <ellipse cx="240" cy="282" rx="19" ry="4" fill="#E0B989" stroke="#6B1D2E" stroke-width="2"/>
+            <path d="M226 281c1-12 6-19 14-19s13 7 14 19z" fill="#F1D38A" stroke="#6B1D2E" stroke-width="2.5"/>
+            <path d="M231 276q9-8 18 0" fill="none" stroke="#FFF6EA" stroke-width="2" opacity=".8"/>
+            <circle cx="240" cy="260" r="4" fill="#E5484D" stroke="#6B1D2E" stroke-width="2"/>
+          </g>
         </svg>
-      </div>
+      </figure>
+
+      <aside class="bureau-ticker" aria-label="Today's bureau update">
+        <span class="ticker-label">TODAY AT THE BUREAU</span>
+        <p>1 umbrella, 1 sock, 3 pages, 1 very polite droplet</p>
+      </aside>
     </main>
 
     <footer class="site-footer">

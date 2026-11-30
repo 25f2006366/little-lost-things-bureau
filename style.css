@@ -159,6 +159,7 @@ p {
   position: relative;
   height: 330px;
   overflow: hidden;
+  overflow: clip;
   border: 1px solid rgb(107 29 46 / 15%);
   border-radius: 26px 26px 18px 18px;
   background:
@@ -695,15 +696,6 @@ p {
   font-size: 1.04rem;
 }
 
-.back-link {
-  display: inline-flex;
-  min-height: 44px;
-  align-items: center;
-  padding: 2px 10px;
-  font-size: 0.9rem;
-  font-weight: 650;
-}
-
 .home-hint {
   margin: 14px 0 0;
   border-left: 4px solid var(--pink);
@@ -910,10 +902,17 @@ p {
 
 .lobby {
   width: min(100% - 32px, 560px);
-  min-height: calc(100vh - 136px);
   margin: 0 auto;
-  padding: clamp(50px, 12vh, 105px) 0 40px;
+  padding: clamp(28px, 6vh, 60px) 0 32px;
   text-align: center;
+}
+
+.lobby .eyebrow {
+  margin: 0 0 10px;
+  color: var(--burgundy);
+  font-size: 0.7rem;
+  font-weight: 850;
+  letter-spacing: 0.14em;
 }
 
 .masthead {
@@ -957,20 +956,68 @@ p {
 }
 
 .lobby .intro {
-  margin: 0 auto 26px;
+  max-width: 500px;
+  margin: 0 auto 22px;
   font-size: 1rem;
-  line-height: 1.65;
+  line-height: 1.55;
 }
 
-.lobby-art {
-  width: min(100%, 280px);
-  margin: 30px auto 0;
+.lobby > .button {
+  min-width: min(100%, 286px);
+  min-height: 56px;
+  padding: 13px 24px;
+  font-size: 1rem;
 }
 
-.lobby-art svg {
+.lobby-storefront {
+  width: min(100%, 520px);
+  margin: 28px auto 0;
+}
+
+.lobby-storefront svg {
   display: block;
   width: 100%;
   height: auto;
+}
+
+.bureau-ticker {
+  display: grid;
+  width: min(100%, 560px);
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 12px;
+  margin: 20px auto 0;
+  border: 1px dashed rgb(107 29 46 / 42%);
+  border-left: 5px solid var(--red);
+  border-radius: 12px;
+  padding: 12px 15px;
+  background:
+    repeating-linear-gradient(0deg, rgb(107 29 46 / 3%) 0 1px, transparent 1px 7px),
+    #fffaf3;
+  box-shadow: 0 6px 16px rgb(75 24 37 / 8%);
+  color: var(--burgundy);
+  text-align: left;
+}
+
+.ticker-label {
+  border-radius: 999px;
+  padding: 6px 9px;
+  background: var(--pink);
+  color: var(--burgundy);
+  font-size: 0.61rem;
+  font-weight: 900;
+  letter-spacing: 0.09em;
+  white-space: nowrap;
+}
+
+.bureau-ticker p {
+  margin: 0;
+  color: var(--burgundy);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 0.9rem;
+  font-weight: 650;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
 }
 
 @media (max-width: 390px) {
@@ -999,6 +1046,21 @@ p {
 
   .pip-speech {
     right: -58px;
+  }
+
+  .lobby {
+    width: calc(100% - 24px);
+    padding-top: 28px;
+  }
+
+  .bureau-ticker {
+    grid-template-columns: 1fr;
+    gap: 7px;
+    padding: 12px;
+  }
+
+  .ticker-label {
+    justify-self: start;
   }
 }
 
