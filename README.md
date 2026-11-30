@@ -4,8 +4,8 @@
 
 Built for the **404 Hackathon** (29-30 Nov 2026) in the **Cute** world.
 
-**Live site:** https://YOUR-SITE.vercel.app
-**Example broken link:** https://YOUR-SITE.vercel.app/lost/umbrella
+**Live site:** https://little-lost-things-bureau.vercel.app
+**Example broken link:** https://little-lost-things-bureau.vercel.app/lost/umbrella
 
 ---
 
